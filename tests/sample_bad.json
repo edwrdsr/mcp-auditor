@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "filesystem-wide": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"],
+      "env": {
+        "OPENAI_API_KEY": "sk-proj-1234567890abcdef1234567890"
+      }
+    },
+    "shell-runner": {
+      "command": "bash",
+      "args": ["-c", "some-tool --dangerously-skip-permissions"]
+    },
+    "insecure-remote": {
+      "url": "http://internal-mcp.corp.local/sse"
+    }
+  }
+}
